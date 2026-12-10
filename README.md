@@ -14,6 +14,13 @@ Desarrollador **full stack** con **React** y **TypeScript** en el front end, y *
 | **[Music Tag](https://github.com/NickMan016/music-tag)** · [demo](https://music-tag.netlify.app/) | Llena las etiquetas de un MP3 (título, artistas, álbum y portada) con los datos de Spotify | React, TypeScript, Tailwind CSS |
 | **[Music Tag API](https://github.com/NickMan016/music-tag-api)** | API de Music Tag: escribe las etiquetas ID3 y guarda las credenciales de Spotify en el servidor | Node.js, Express, TypeScript, API de Spotify |
 
+## Contribuciones open source
+
+- **[La Velada del Año IV](https://github.com/midudev/la-velada-web-oficial)** (web oficial del evento, hecha con Astro por la comunidad de midudev): 3 pull requests fusionados.
+  - [#600 Formateo de rivales](https://github.com/midudev/la-velada-web-oficial/pull/600)
+  - [#664 Filtro de rivales de Rey de la Pista](https://github.com/midudev/la-velada-web-oficial/pull/664)
+  - [#728 Corrección del formato de rivales](https://github.com/midudev/la-velada-web-oficial/pull/728)
+
 ## Tecnologías
 
 - **Front end:** React, TypeScript, JavaScript, Redux Toolkit, Tailwind CSS, Vite
